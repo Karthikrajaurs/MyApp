@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="@drawable/dialog_background">
+
+    <!-- Icon -->
+    <View
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:background="@drawable/circle_background_main"/>
+
+    <FrameLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="-80dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_settings"
+            android:tint="#FFFFFF"/>
+    </FrameLayout>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AI Processing"
+        android:textSize="24sp"
+        android:textColor="#1F1F1F"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Processing Steps -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="24dp">
+
+        <!-- Step 1 -->
+        <LinearLayout
+            android:id="@+id/step1Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <View
+                android:id="@+id/step1Indicator"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/step_indicator_active"/>
+
+            <TextView
+                android:id="@+id/step1Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cleaning audio..."
+                android:textSize="16sp"
+                android:textColor="#1F1F1F"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <!-- Step 2 -->
+        <LinearLayout
+            android:id="@+id/step2Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <View
+                android:id="@+id/step2Indicator"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/step_indicator_inactive"/>
+
+            <TextView
+                android:id="@+id/step2Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Converting speech to text..."
+                android:textSize="16sp"
+                android:textColor="#9CA3AF"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <!-- Step 3 -->
+        <LinearLayout
+            android:id="@+id/step3Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <View
+                android:id="@+id/step3Indicator"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/step_indicator_inactive"/>
+
+            <TextView
+                android:id="@+id/step3Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Generating AI summary..."
+                android:textSize="16sp"
+                android:textColor="#9CA3AF"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

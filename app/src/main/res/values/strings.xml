@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Summit</string>
+    <string name="listening">Listening…</string>
+    <string name="stopped">Stopped.</string>
+    <string name="model_error">Model load error: %s</string>
+    <string name="partial_result">Partial: %s</string>
+    <string name="final_result">Final: %s</string>
+    <string name="recognition_error">Error: %s</string>
+    <string name="timeout">Recognition timeout</string>
+    <string name="permission_granted">Microphone permission granted</string>
+    <string name="permission_denied">Microphone permission denied</string>
+</resources>
